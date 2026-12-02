@@ -1,0 +1,16 @@
+---
+version: v1
+type: profile
+name: mindersec-release-tags
+display_name: mindersec Immutable Release Tags
+context:
+  provider: github
+# First rule moved from observe-only to remediation (see supply_chain.yaml).
+# The org has no tag rulesets yet, so Minder creates a repository ruleset
+# named "Immutable Release Tags" that blocks updating, deleting or
+# force-pushing tags matching refs/tags/v*.*.*. Branches are not affected.
+alert: "off"
+remediate: "on"
+repository:
+  - type: release_tags_immutable
+    def: {}
