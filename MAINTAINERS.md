@@ -27,12 +27,17 @@ To become an org member, you must meet the following criteria:
 1. **Demonstrated Contribution**:
 
    - Have participated meaningfully in resolving multiple issues in the
-     `mindersec` organization.
+     `mindersec` organization, including issues and pull requests opened by
+     others. Reproducing bugs, answering questions, and reviewing pull requests
+     all count. Merged code alone is not enough.
 
-Candidates who have met these criteria may request membership in the GitHub
-organization by updating the [terraform configuration](./config/users.tf). These
-PRs must be reviewed by a Maintainer, and are subject to review by the
-Maintainers / Steering Committee.
+Maintainers suggest new org members based on these criteria. If you think you
+meet them, ask a Maintainer or post in the `#minder` Slack channel instead of
+opening a pull request.
+
+Once the Maintainers agree, one of them adds the new member to the
+[terraform configuration](./config/users.tf). That pull request must be reviewed
+by another Maintainer.
 
 ## Requirements for Becoming a Maintainer
 
